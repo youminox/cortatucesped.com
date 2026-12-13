@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "cortacesped-bateria",
+    "name": "Cortacéspedes a Batería",
+    "shortName": "Batería Li-Ion",
+    "description": "Comparativas técnicas, autonomías reales y guías de compra de cortacéspedes inalámbricos 18V/20V, 36V/40V y 56V/80V con motores brushless.",
+    "cluster": "bateria",
+    "icon": "🔋",
+    "legacyWp": false
+  },
+  {
+    "slug": "cortacesped-gasolina",
+    "name": "Cortacéspedes de Gasolina",
+    "shortName": "Gasolina 4T",
+    "description": "Análisis de cortacéspedes a gasolina 4 tiempos, modelos autopropulsados, nafteros y a explosión para jardines medianos, grandes y terrenos con pendiente.",
+    "cluster": "gasolina",
+    "icon": "⛽",
+    "legacyWp": false
+  },
+  {
+    "slug": "robots-cortacesped",
+    "name": "Robots Cortacésped",
+    "shortName": "Robots RTK",
+    "description": "Guías y comparativas de robots cortacésped autónomos sin cable perimetral GPS/RTK, con visión IA y con cable perimetral para 300 m² a 3,000 m².",
+    "cluster": "robots",
+    "icon": "🤖",
+    "legacyWp": false
+  },
+  {
+    "slug": "cortacesped-electrico",
+    "name": "Cortacéspedes Eléctricos",
+    "shortName": "Eléctricos",
+    "description": "Reseñas de cortacéspedes eléctricos con cable de 1200W a 1800W, modelos compactos ligeros, colchón de aire y marcas populares de Europa y Latinoamérica.",
+    "cluster": "electrico",
+    "icon": "⚡",
+    "legacyWp": false
+  },
+  {
+    "slug": "tractores-y-manuales",
+    "name": "Tractores y Manuales Helicoidales",
+    "shortName": "Tractores y Manuales",
+    "description": "Tractores cortacésped hidrostáticos, giro cero (zero-turn) para fincas extensas y cortacéspedes manuales helicoidales silenciosos de precisión.",
+    "cluster": "tractores-manuales",
+    "icon": "🚜",
+    "legacyWp": false
+  },
+  {
+    "slug": "desbrozadoras-y-bordes",
+    "name": "Desbrozadoras, Bordeadoras y Sopladores",
+    "shortName": "Desbrozadoras",
+    "description": "Desbrozadoras a gasolina y batería, bordeadoras y orilladoras de césped, cortabordes, sopladores de hojas, cabezales de hilo y discos de corte.",
+    "cluster": "desbrozadoras",
+    "icon": "🌿",
+    "legacyWp": false
+  },
+  {
+    "slug": "mantenimiento-y-motores",
+    "name": "Repuestos, Aceites y Motores",
+    "shortName": "Motores y Aceite",
+    "description": "Manual técnico de aceites SAE 30 y 10W-30, mezcla 2T, carburadores, bujías, afilado y equilibrado de cuchillas, filtros y diagnóstico de averías.",
+    "cluster": "mantenimiento",
+    "icon": "🔧",
+    "legacyWp": false
+  },
+  {
+    "slug": "cuidado-del-cesped",
+    "name": "Escarificadores y Cuidado del Césped",
+    "shortName": "Agronomía Césped",
+    "description": "Escarificadores y aireadores, alturas exactas de corte por especie (bermuda, festuca, kikuyo, ray-grass), mulching, riego, abonado y calendario estacional.",
+    "cluster": "agronomia",
+    "icon": "🌱",
+    "legacyWp": false
+  }
+]

@@ -1,0 +1,1893 @@
+{
+  "summary": {
+    "generatedAt": "2026-12-12T14:21:04.983Z",
+    "totalXmlPostAndPageItems": 263,
+    "publishedUrls": 261,
+    "countsPublished": {
+      "keep_and_boost": 6,
+      "change_url_301": 29,
+      "merge_301": 20,
+      "delete_prune": 206
+    },
+    "survivingArticlesCount": 30,
+    "redirectsCount": 49,
+    "pruned410Count": 207
+  },
+  "urls": [
+    {
+      "id": 3,
+      "path": "/privacy-policy/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/politica-de-privacidad/"
+    },
+    {
+      "id": 10,
+      "path": "/aviso-legal/",
+      "action": "keep_and_boost",
+      "expect": 200,
+      "target": "/aviso-legal/"
+    },
+    {
+      "id": 12,
+      "path": "/politica-de-cookies/",
+      "action": "keep_and_boost",
+      "expect": 200,
+      "target": "/politica-de-cookies/"
+    },
+    {
+      "id": 14,
+      "path": "/hola-hablamos/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/sobre-nosotros/"
+    },
+    {
+      "id": 33,
+      "path": "/curiosidades/como-cortar-el-cesped-mas-rapido-descubre-los-mejores-trucos/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/cuanto-se-tarda-en-cortar-el-cesped/"
+    },
+    {
+      "id": 36,
+      "path": "/curiosidades/como-cortar-el-cesped-sin-maquina-metodos-simples-y-efectivos/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/como-cortar-el-cesped-sin-maquina/"
+    },
+    {
+      "id": 237,
+      "path": "/",
+      "action": "keep_and_boost",
+      "expect": 200,
+      "target": "/"
+    },
+    {
+      "id": 40,
+      "path": "/curiosidades/como-cortar-el-pasto-manual-guia-practica-y-facil/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/tractores-y-manuales/mejores-cortacespedes-manuales-helicoidales/"
+    },
+    {
+      "id": 43,
+      "path": "/curiosidades/como-cortar-el-pasto-sin-cortadora-metodos-faciles-y-efectivos/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/como-cortar-el-cesped-sin-maquina/"
+    },
+    {
+      "id": 46,
+      "path": "/curiosidades/como-cortar-pasto-duro-descubre-los-mejores-metodos-y-herramientas/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/desbrozadoras-y-bordes/como-cortar-pasto-duro-y-alto/"
+    },
+    {
+      "id": 50,
+      "path": "/curiosidades/como-hacer-para-que-no-salga-mas-pasto-soluciones-efectivas-y-permanentes/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/como-quitar-el-pasto-de-un-terreno/"
+    },
+    {
+      "id": 53,
+      "path": "/curiosidades/como-puedo-cortar-el-pasto-sin-maquina-metodos-simples-y-efectivos/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/como-cortar-el-cesped-sin-maquina/"
+    },
+    {
+      "id": 56,
+      "path": "/curiosidades/como-quitar-el-pasto-de-un-terreno-soluciones-eficaces-y-faciles/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/como-quitar-el-pasto-de-un-terreno/"
+    },
+    {
+      "id": 59,
+      "path": "/curiosidades/como-saber-que-maquina-de-cortar-pasto-comprar-tu-guia-definitiva/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cortacesped-bateria/precios-cortacesped-guia-compra/"
+    },
+    {
+      "id": 62,
+      "path": "/curiosidades/como-se-corta-el-cesped-por-primera-vez-guia-facil-para-principiantes/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/como-cortar-el-cesped-por-primera-vez/"
+    },
+    {
+      "id": 65,
+      "path": "/curiosidades/como-se-debe-cortar-el-pasto-consejos-practicos-para-un-cesped-perfecto/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/como-cortar-el-cesped-correctamente/"
+    },
+    {
+      "id": 68,
+      "path": "/curiosidades/como-se-le-dice-a-la-persona-que-corta-el-cesped-descubre-el-termino-correcto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 71,
+      "path": "/curiosidades/como-se-llama-la-maquina-para-cortar-el-cesped-descubre-su-nombre-y-mas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 74,
+      "path": "/curiosidades/como-se-poda-el-cesped-guia-practica-para-un-jardin-impecable/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/como-cortar-el-cesped-correctamente/"
+    },
+    {
+      "id": 77,
+      "path": "/curiosidades/cual-es-la-altura-ideal-del-cesped-descubre-el-secreto-para-un-jardin-perfecto/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/altura-ideal-corte-cesped/"
+    },
+    {
+      "id": 80,
+      "path": "/curiosidades/cual-es-la-cortadora-de-cesped-electrica-mas-potente-encuentra-la-mejor-opcion-para-tu-jardin/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cortacesped-electrico/mejores-cortacespedes-electricos/"
+    },
+    {
+      "id": 83,
+      "path": "/curiosidades/cual-es-la-mejor-cortadora-de-cesped-encuentra-tu-companera-perfecta-para-el-jardin/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cortacesped-bateria/precios-cortacesped-guia-compra/"
+    },
+    {
+      "id": 86,
+      "path": "/curiosidades/cual-es-la-mejor-hora-para-cortar-el-cesped-descubre-el-momento-perfecto/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/mejor-hora-para-cortar-el-cesped/"
+    },
+    {
+      "id": 89,
+      "path": "/curiosidades/cual-es-la-mejor-manera-de-cortar-el-cesped-transforma-tu-jardin-con-estilo/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/como-cortar-el-cesped-correctamente/"
+    },
+    {
+      "id": 92,
+      "path": "/curiosidades/cual-es-la-mejor-marca-de-cortadora-de-cesped-descubre-tu-companera-perfecta/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cortacesped-gasolina/mejores-marcas-cortacesped/"
+    },
+    {
+      "id": 95,
+      "path": "/curiosidades/cuando-cortar-el-pasto-para-que-no-crezca-tan-rapido-descubre-el-secreto-del-cesped-perfecto/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/frecuencia-corte-cesped-crecimiento/"
+    },
+    {
+      "id": 98,
+      "path": "/curiosidades/cuando-no-se-debe-cortar-el-pasto-evita-estos-momentos-y-salva-tu-cesped/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/mejor-hora-para-cortar-el-cesped/"
+    },
+    {
+      "id": 101,
+      "path": "/curiosidades/cuando-se-corta-el-pasto-se-riega-descubre-el-secreto-para-un-cesped-de-revista/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/regar-cesped-antes-o-despues-de-cortar/"
+    },
+    {
+      "id": 104,
+      "path": "/curiosidades/cuanto-cobran-por-cortar-el-pasto-de-una-casa-descubre-cuanto-cuesta-mantener-tu-jardin-impecable/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 107,
+      "path": "/curiosidades/cuanto-consume-una-maquina-de-cortar-pasto-electrica-descubre-el-secreto-del-ahorro-energetico/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cortacesped-electrico/consumo-electrico-cortacesped-watts/"
+    },
+    {
+      "id": 110,
+      "path": "/curiosidades/cuanto-es-400-watts-en-dinero-descubre-lo-que-realmente-cuesta/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 113,
+      "path": "/curiosidades/cuanto-es-50-watts-de-potencia-descubre-lo-que-realmente-significa/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 116,
+      "path": "/curiosidades/cuanto-es-el-consumo-de-1500-watts-descubre-el-impacto-en-tu-factura/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 119,
+      "path": "/curiosidades/cuanto-se-cobra-la-cortadora-de-pasto-descubre-el-costo-de-mantener-tu-jardin-impecable/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 122,
+      "path": "/curiosidades/cuanto-se-tarda-en-cortar-el-pasto-descubre-el-tiempo-que-necesitas-para-un-jardin-perfecto/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/cuanto-se-tarda-en-cortar-el-cesped/"
+    },
+    {
+      "id": 125,
+      "path": "/curiosidades/cuanto-tiempo-dura-la-mezcla-de-gasolina-y-aceite-descubre-el-misterio-de-tu-cortadora-de-cesped/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/mantenimiento-y-motores/mezcla-gasolina-aceite-2-tiempos/"
+    },
+    {
+      "id": 128,
+      "path": "/curiosidades/cuantos-hp-tiene-que-tener-una-maquina-de-cortar-pasto-descubre-la-potencia-ideal-para-tu-jardin/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/mantenimiento-y-motores/potencia-hp-cc-cortacesped/"
+    },
+    {
+      "id": 131,
+      "path": "/curiosidades/cuantos-hp-tiene-una-cortadora-de-cesped-descubre-la-potencia-ideal-para-tu-jardin/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/mantenimiento-y-motores/potencia-hp-cc-cortacesped/"
+    },
+    {
+      "id": 134,
+      "path": "/curiosidades/cuantos-litros-de-aceite-lleva-una-cortadora-de-cesped-despejemos-el-misterio/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/curiosidades/que-aceite-lleva-un-corta-cesped-descubre-el-lubricante-ideal-para-tu-maquina/"
+    },
+    {
+      "id": 137,
+      "path": "/curiosidades/cuantos-son-1000-watts-en-soles-descubre-el-costo-energetico-de-tus-electrodomesticos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 140,
+      "path": "/curiosidades/donde-guardar-la-cortadora-de-pasto-encuentra-el-escondite-perfecto-para-tu-aliada-verde/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/mantenimiento-y-motores/como-guardar-cortacesped-invierno/"
+    },
+    {
+      "id": 143,
+      "path": "/curiosidades/donde-se-tira-el-cesped-cortado-dale-un-buen-destino-a-tus-recortes/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/que-hacer-con-el-cesped-cortado-mulching-compost/"
+    },
+    {
+      "id": 146,
+      "path": "/curiosidades/que-aceite-lleva-un-corta-cesped-descubre-el-lubricante-ideal-para-tu-maquina/",
+      "action": "keep_and_boost",
+      "expect": 200,
+      "target": "/curiosidades/que-aceite-lleva-un-corta-cesped-descubre-el-lubricante-ideal-para-tu-maquina/"
+    },
+    {
+      "id": 149,
+      "path": "/curiosidades/que-cantidad-de-aceite-lleva-una-podadora-de-pasto-descubre-el-secreto-para-mantener-tu-jardin-impecable/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/curiosidades/que-aceite-lleva-un-corta-cesped-descubre-el-lubricante-ideal-para-tu-maquina/"
+    },
+    {
+      "id": 152,
+      "path": "/curiosidades/que-combustible-lleva-la-maquina-de-cortar-pasto-alimenta-tu-jardin-con-la-energia-adecuada/",
+      "action": "keep_and_boost",
+      "expect": 200,
+      "target": "/curiosidades/que-combustible-lleva-la-maquina-de-cortar-pasto-alimenta-tu-jardin-con-la-energia-adecuada/"
+    },
+    {
+      "id": 155,
+      "path": "/curiosidades/que-debo-tener-en-cuenta-a-la-hora-de-comprar-una-maquina-de-cortar-cesped-aventurate-en-el-mundo-del-cesped-perfecto/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cortacesped-bateria/precios-cortacesped-guia-compra/"
+    },
+    {
+      "id": 158,
+      "path": "/curiosidades/que-es-lo-mejor-para-cortar-el-cesped-descubre-la-herramienta-perfecta-para-tu-jardin/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cortacesped-bateria/precios-cortacesped-guia-compra/"
+    },
+    {
+      "id": 161,
+      "path": "/curiosidades/que-es-mejor-una-cortadora-de-cesped-de-100w-o-50w-descubre-la-potencia-ideal-para-tu-jardin/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 164,
+      "path": "/curiosidades/que-es-mejor-podadora-electrica-o-de-gasolina-descubre-la-opcion-ideal-para-tu-jardin/",
+      "action": "keep_and_boost",
+      "expect": 200,
+      "target": "/curiosidades/que-es-mejor-podadora-electrica-o-de-gasolina-descubre-la-opcion-ideal-para-tu-jardin/"
+    },
+    {
+      "id": 167,
+      "path": "/curiosidades/que-es-mejor-podadora-manual-o-electrica-descubre-la-herramienta-ideal-para-tu-jardin/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/tractores-y-manuales/cortacesped-manual-vs-electrico/"
+    },
+    {
+      "id": 170,
+      "path": "/curiosidades/que-es-una-podadora-de-pasto-electrica-descubre-la-herramienta-perfecta-para-tu-jardin/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cortacesped-electrico/mejores-cortacespedes-electricos/"
+    },
+    {
+      "id": 173,
+      "path": "/curiosidades/que-hacer-con-el-cesped-recien-cortado-transforma-tu-jardin-y-diviertete-en-el-proceso/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cuidado-del-cesped/que-hacer-con-el-cesped-cortado-mulching-compost/"
+    },
+    {
+      "id": 200,
+      "path": "/resenas/descubre-la-mejor-desbrozadora-electrica-para-tu-jardin-la-herramienta-perfecta-para-un-cesped-impecable/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/desbrozadoras-y-bordes/mejores-desbrozadoras-electricas/"
+    },
+    {
+      "id": 203,
+      "path": "/resenas/descubre-la-mejor-cortadora-de-cesped-electrica-para-un-jardin-perfecto/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cortacesped-electrico/mejores-cortacespedes-electricos/"
+    },
+    {
+      "id": 206,
+      "path": "/resenas/la-mejor-bordeadora-de-cesped-manten-tu-jardin-impecable-con-la-herramienta-perfecta/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/desbrozadoras-y-bordes/mejores-bordeadoras-orilladoras-cesped/"
+    },
+    {
+      "id": 209,
+      "path": "/resenas/la-mejor-cortadora-de-cesped-manual-manten-tu-jardin-impecable-de-manera-ecologica-y-eficiente/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/tractores-y-manuales/mejores-cortacespedes-manuales-helicoidales/"
+    },
+    {
+      "id": 212,
+      "path": "/resenas/la-mejor-cortadora-de-cesped-a-explosion-potencia-y-eficiencia-para-tu-jardin/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cortacesped-gasolina/mejores-cortacespedes-gasolina-nafteros/"
+    },
+    {
+      "id": 216,
+      "path": "/resenas/la-mejor-cortadora-de-pasto-naftera-potencia-y-eficiencia-para-tu-jardin/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cortacesped-gasolina/mejores-cortacespedes-gasolina-nafteros/"
+    },
+    {
+      "id": 219,
+      "path": "/resenas/descubre-la-mejor-petri-cortadora-de-cesped-para-tu-jardin-eficiencia-y-calidad-garantizada/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cortacesped-electrico/cortadora-de-cesped-petri-opiniones/"
+    },
+    {
+      "id": 222,
+      "path": "/resenas/descubre-la-mejor-cortadora-de-cesped-dibra-eficiencia-y-calidad-para-tu-jardin/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cortacesped-electrico/cortadora-de-cesped-dibra-opiniones/"
+    },
+    {
+      "id": 225,
+      "path": "/resenas/descubre-la-mejor-cortadora-de-cesped-naftera-potencia-y-eficiencia-para-tu-jardin/",
+      "action": "merge_301",
+      "expect": 301,
+      "target": "/cortacesped-gasolina/mejores-cortacespedes-gasolina-nafteros/"
+    },
+    {
+      "id": 228,
+      "path": "/resenas/descubre-la-mejor-cortadora-de-cesped-tractor-eficiencia-y-comodidad-para-grandes-jardines/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/tractores-y-manuales/mejores-tractores-cortacesped/"
+    },
+    {
+      "id": 231,
+      "path": "/resenas/descubre-el-precio-de-las-cortadoras-de-cesped-encuentra-la-mejor-opcion-para-tu-jardin/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/cortacesped-bateria/precios-cortacesped-guia-compra/"
+    },
+    {
+      "id": 234,
+      "path": "/resenas/revoluciona-tu-jardin-con-una-cortadora-de-cesped-robot-tecnologia-y-comodidad-al-alcance-de-tu-mano/",
+      "action": "change_url_301",
+      "expect": 301,
+      "target": "/robots-cortacesped/mejores-robots-cortacesped/"
+    },
+    {
+      "id": 255,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-a-gasolina-con-bolsa-recolectora/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 257,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-a-gasolina-en-climas-calidos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 259,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-a-gasolina-para-cortar-en-silencio/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 261,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-a-gasolina-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 263,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-de-empuje-con-diseno-ergonomico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 265,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-de-empuje-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 267,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-de-empuje-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 269,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-de-empuje-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 271,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-de-empuje-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 273,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-de-empuje-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 275,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-de-empuje-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 277,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-de-empuje-para-uso-diario/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 279,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-electrica-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 281,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-electrica-con-diseno-ergonomico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 286,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-electrica-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 288,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-electrica-para-cortes-precisos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 290,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-electrica-para-uso-diario/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 292,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-manual-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 294,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-manual-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 296,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-manual-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 298,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-manual-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 300,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-manual-para-cortar-en-silencio/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 302,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-manual-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 304,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-manual-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 306,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-cesped-manual-para-uso-diario/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 308,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-inalambrica-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 310,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-inalambrica-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 312,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-inalambrica-para-cortes-precisos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 314,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-inalambrica-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 316,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-inalambrica-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 318,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-inalambrica-para-terrenos-grandes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 320,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-profesional-con-diseno-ergonomico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 322,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-profesional-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 324,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-profesional-en-climas-calidos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 326,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-profesional-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 328,
+      "path": "/curiosidades/cuidados-de-una-cortadora-de-pasto-profesional-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 330,
+      "path": "/curiosidades/cuidados-de-una-minicortadora-de-pasto-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 332,
+      "path": "/curiosidades/cuidados-de-una-minicortadora-de-pasto-para-cortar-en-silencio/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 334,
+      "path": "/curiosidades/cuidados-de-una-minicortadora-de-pasto-para-cortes-precisos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 336,
+      "path": "/curiosidades/cuidados-de-una-maquina-cortadora-de-cesped-domestica-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 338,
+      "path": "/curiosidades/cuidados-de-una-maquina-cortadora-de-cesped-domestica-para-cortar-en-silencio/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 340,
+      "path": "/curiosidades/cuidados-de-una-robot-cortacesped-en-climas-calidos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 342,
+      "path": "/curiosidades/cuidados-de-una-robot-cortacesped-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 344,
+      "path": "/curiosidades/cuidados-de-una-robot-cortacesped-para-cortar-en-silencio/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 346,
+      "path": "/curiosidades/cuidados-de-una-robot-cortacesped-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 348,
+      "path": "/curiosidades/cuidados-de-una-robot-cortacesped-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 350,
+      "path": "/curiosidades/cuidados-de-una-tractor-cortacesped-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 352,
+      "path": "/curiosidades/cuidados-de-una-tractor-cortacesped-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 354,
+      "path": "/curiosidades/cuidados-de-una-tractor-cortacesped-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 356,
+      "path": "/curiosidades/cuidados-de-una-tractor-cortacesped-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 358,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-a-gasolina-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 360,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-a-gasolina-para-terrenos-grandes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 362,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-de-empuje-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 364,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-de-empuje-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 366,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-de-empuje-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 368,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-de-empuje-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 370,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-de-empuje-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 372,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-de-empuje-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 374,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-de-empuje-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 376,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-electrica-con-diseno-ergonomico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 378,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-electrica-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 380,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-electrica-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 382,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-electrica-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 384,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-manual-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 386,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-manual-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 388,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-cesped-manual-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 390,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-inalambrica-con-bajo-consumo-electrico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 392,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-inalambrica-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 394,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-inalambrica-para-cortar-en-silencio/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 396,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-inalambrica-para-cortes-precisos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 398,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-inalambrica-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 400,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-inalambrica-para-terrenos-grandes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 402,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-profesional-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 404,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-profesional-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 406,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-profesional-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 408,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-profesional-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 410,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-profesional-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 412,
+      "path": "/curiosidades/cuando-cambiar-una-cortadora-de-pasto-profesional-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 414,
+      "path": "/curiosidades/cuando-cambiar-una-minicortadora-de-pasto-con-bajo-consumo-electrico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 416,
+      "path": "/curiosidades/cuando-cambiar-una-minicortadora-de-pasto-con-diseno-ergonomico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 418,
+      "path": "/curiosidades/cuando-cambiar-una-minicortadora-de-pasto-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 420,
+      "path": "/curiosidades/cuando-cambiar-una-minicortadora-de-pasto-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 422,
+      "path": "/curiosidades/cuando-cambiar-una-minicortadora-de-pasto-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 424,
+      "path": "/curiosidades/cuando-cambiar-una-maquina-cortadora-de-cesped-domestica-para-cortar-en-silencio/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 426,
+      "path": "/curiosidades/cuando-cambiar-una-maquina-cortadora-de-cesped-domestica-para-cortes-precisos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 428,
+      "path": "/curiosidades/cuando-cambiar-una-maquina-cortadora-de-cesped-domestica-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 430,
+      "path": "/curiosidades/cuando-cambiar-una-maquina-cortadora-de-cesped-domestica-para-uso-diario/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 432,
+      "path": "/curiosidades/cuando-cambiar-una-robot-cortacesped-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 434,
+      "path": "/curiosidades/cuanto-consume-una-cortadora-de-pasto-profesional-en-climas-calidos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 436,
+      "path": "/curiosidades/cuanto-consume-una-cortadora-de-pasto-profesional-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 438,
+      "path": "/curiosidades/cuanto-consume-una-minicortadora-de-pasto-con-bolsa-recolectora/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 440,
+      "path": "/curiosidades/cuanto-consume-una-minicortadora-de-pasto-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 442,
+      "path": "/curiosidades/cuanto-consume-una-minicortadora-de-pasto-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 444,
+      "path": "/curiosidades/cuanto-consume-una-minicortadora-de-pasto-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 446,
+      "path": "/curiosidades/cuanto-consume-una-minicortadora-de-pasto-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 448,
+      "path": "/curiosidades/cuanto-consume-una-minicortadora-de-pasto-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 450,
+      "path": "/curiosidades/cuanto-consume-una-minicortadora-de-pasto-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 452,
+      "path": "/curiosidades/cuanto-consume-una-maquina-cortadora-de-cesped-domestica-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 454,
+      "path": "/curiosidades/cuanto-consume-una-maquina-cortadora-de-cesped-domestica-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 456,
+      "path": "/curiosidades/cuanto-consume-una-maquina-cortadora-de-cesped-domestica-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 458,
+      "path": "/curiosidades/cuanto-consume-una-maquina-cortadora-de-cesped-domestica-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 460,
+      "path": "/curiosidades/cuanto-consume-una-maquina-cortadora-de-cesped-domestica-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 462,
+      "path": "/curiosidades/cuanto-consume-una-robot-cortacesped-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 464,
+      "path": "/curiosidades/cuanto-consume-una-robot-cortacesped-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 466,
+      "path": "/curiosidades/cuanto-consume-una-robot-cortacesped-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 468,
+      "path": "/curiosidades/cuanto-consume-una-tractor-cortacesped-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 470,
+      "path": "/curiosidades/cuanto-consume-una-tractor-cortacesped-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 472,
+      "path": "/curiosidades/cuanto-consume-una-tractor-cortacesped-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 474,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-a-gasolina-con-bajo-consumo-electrico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 476,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-a-gasolina-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 478,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-a-gasolina-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 480,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-a-gasolina-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 482,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-a-gasolina-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 484,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-a-gasolina-para-cortes-precisos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 486,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-a-gasolina-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 488,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-a-gasolina-para-uso-diario/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 490,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-de-empuje-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 492,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-de-empuje-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 494,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-de-empuje-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 496,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-de-empuje-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 498,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-de-empuje-para-terrenos-grandes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 500,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-de-empuje-para-uso-diario/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 502,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-electrica-en-climas-calidos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 504,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-electrica-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 506,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-electrica-para-terrenos-grandes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 508,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-manual-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 510,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-manual-para-cortes-precisos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 512,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-manual-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 514,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-cesped-manual-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 516,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-inalambrica-con-bolsa-recolectora/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 518,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-inalambrica-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 520,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-inalambrica-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 522,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-inalambrica-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 524,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-inalambrica-para-cortes-precisos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 526,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-inalambrica-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 528,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-inalambrica-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 530,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-profesional-con-bajo-consumo-electrico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 532,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-profesional-con-bolsa-recolectora/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 534,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-profesional-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 536,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-profesional-en-climas-calidos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 538,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-profesional-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 540,
+      "path": "/curiosidades/cuanto-cuesta-una-cortadora-de-pasto-profesional-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 542,
+      "path": "/curiosidades/cuanto-cuesta-una-minicortadora-de-pasto-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 544,
+      "path": "/curiosidades/cuanto-cuesta-una-minicortadora-de-pasto-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 546,
+      "path": "/curiosidades/cuanto-cuesta-una-minicortadora-de-pasto-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 548,
+      "path": "/curiosidades/cuanto-cuesta-una-minicortadora-de-pasto-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 550,
+      "path": "/curiosidades/cuanto-cuesta-una-minicortadora-de-pasto-para-cortar-en-silencio/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 552,
+      "path": "/curiosidades/cuanto-cuesta-una-minicortadora-de-pasto-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 554,
+      "path": "/curiosidades/cuanto-cuesta-una-maquina-cortadora-de-cesped-domestica-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 556,
+      "path": "/curiosidades/cuanto-cuesta-una-maquina-cortadora-de-cesped-domestica-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 558,
+      "path": "/curiosidades/cuanto-cuesta-una-maquina-cortadora-de-cesped-domestica-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 560,
+      "path": "/curiosidades/cuanto-cuesta-una-robot-cortacesped-con-bajo-consumo-electrico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 562,
+      "path": "/curiosidades/cuanto-cuesta-una-robot-cortacesped-con-bolsa-recolectora/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 564,
+      "path": "/curiosidades/cuanto-cuesta-una-robot-cortacesped-con-diseno-ergonomico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 566,
+      "path": "/curiosidades/cuanto-cuesta-una-robot-cortacesped-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 568,
+      "path": "/curiosidades/cuanto-cuesta-una-robot-cortacesped-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 570,
+      "path": "/curiosidades/cuanto-cuesta-una-robot-cortacesped-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 572,
+      "path": "/curiosidades/cuanto-cuesta-una-robot-cortacesped-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 574,
+      "path": "/curiosidades/cuanto-cuesta-una-tractor-cortacesped-con-bajo-consumo-electrico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 576,
+      "path": "/curiosidades/cuanto-cuesta-una-tractor-cortacesped-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 578,
+      "path": "/curiosidades/cuanto-cuesta-una-tractor-cortacesped-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 580,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-a-gasolina-con-bajo-consumo-electrico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 582,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-a-gasolina-con-bajo-mantenimiento/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 584,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-a-gasolina-con-bolsa-recolectora/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 586,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-a-gasolina-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 588,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-a-gasolina-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 590,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-a-gasolina-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 592,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-a-gasolina-para-cesped-artificial/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 594,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-a-gasolina-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 596,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-a-gasolina-para-terrenos-grandes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 598,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-de-empuje-con-diseno-ergonomico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 600,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-de-empuje-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 602,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-de-empuje-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 604,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-de-empuje-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 606,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-de-empuje-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 608,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-electrica-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 610,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-electrica-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 612,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-electrica-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 614,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-electrica-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 616,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-electrica-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 618,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-electrica-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 620,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-electrica-para-cortes-precisos/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 622,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-electrica-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 624,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-electrica-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 626,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-manual-con-diseno-ergonomico/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 628,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-manual-con-traccion-automatica/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 630,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-manual-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 632,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-manual-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 634,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-manual-para-adultos-mayores/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 636,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-manual-para-jardin-pequeno/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 638,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-manual-para-pasto-grueso/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 640,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-cesped-manual-para-principiantes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 642,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-pasto-inalambrica-de-bajo-presupuesto/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 644,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-pasto-inalambrica-para-cortar-bordes/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 646,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-pasto-profesional-en-terrenos-inclinados/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 648,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-pasto-profesional-en-zonas-humedas/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "id": 651,
+      "path": "/curiosidades/cuanto-dura-una-cortadora-de-pasto-profesional-para-ahorrar-tiempo/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    },
+    {
+      "path": "/curiosidades/",
+      "action": "legacy_archive_301",
+      "expect": 301,
+      "target": "/mantenimiento-y-motores/"
+    },
+    {
+      "path": "/category/curiosidades/",
+      "action": "legacy_archive_301",
+      "expect": 301,
+      "target": "/mantenimiento-y-motores/"
+    },
+    {
+      "path": "/resenas/",
+      "action": "legacy_archive_301",
+      "expect": 301,
+      "target": "/cortacesped-gasolina/"
+    },
+    {
+      "path": "/category/resenas/",
+      "action": "legacy_archive_301",
+      "expect": 301,
+      "target": "/cortacesped-gasolina/"
+    },
+    {
+      "path": "/mejores-marcas/",
+      "action": "legacy_archive_301",
+      "expect": 301,
+      "target": "/cortacesped-bateria/"
+    },
+    {
+      "path": "/blog/",
+      "action": "legacy_archive_301",
+      "expect": 301,
+      "target": "/"
+    },
+    {
+      "path": "/blog/nosotros/",
+      "action": "legacy_archive_301",
+      "expect": 301,
+      "target": "/sobre-nosotros/"
+    },
+    {
+      "path": "/cluster/",
+      "action": "delete_prune",
+      "expect": 410,
+      "target": null
+    }
+  ]
+}

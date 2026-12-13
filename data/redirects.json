@@ -1,0 +1,247 @@
+[
+  {
+    "source": "/privacy-policy/",
+    "destination": "/politica-de-privacidad/",
+    "reason": "Slug heredado en inglés (/privacy-policy/) migrado a español con 301"
+  },
+  {
+    "source": "/hola-hablamos/",
+    "destination": "/sobre-nosotros/",
+    "reason": "Concentrar autoridad E-E-A-T de /hola-hablamos/ en /sobre-nosotros/ con 301"
+  },
+  {
+    "source": "/curiosidades/como-cortar-el-cesped-mas-rapido-descubre-los-mejores-trucos/",
+    "destination": "/cuidado-del-cesped/cuanto-se-tarda-en-cortar-el-cesped/",
+    "reason": "Intención complementaria cortar césped más rápido -> fusionado en ID 122"
+  },
+  {
+    "source": "/curiosidades/como-cortar-el-cesped-sin-maquina-metodos-simples-y-efectivos/",
+    "destination": "/cuidado-del-cesped/como-cortar-el-cesped-sin-maquina/",
+    "reason": "Reubicado desde /curiosidades/como-cortar-el-cesped-sin-maquina-metodos-simples-y-efectivos/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/curiosidades/como-cortar-el-pasto-manual-guia-practica-y-facil/",
+    "destination": "/tractores-y-manuales/mejores-cortacespedes-manuales-helicoidales/",
+    "reason": "Solapamiento cortar pasto manual -> fusionado en ID 209"
+  },
+  {
+    "source": "/curiosidades/como-cortar-el-pasto-sin-cortadora-metodos-faciles-y-efectivos/",
+    "destination": "/cuidado-del-cesped/como-cortar-el-cesped-sin-maquina/",
+    "reason": "Canibalización cortar pasto sin cortadora -> fusionado en ID 36"
+  },
+  {
+    "source": "/curiosidades/como-cortar-pasto-duro-descubre-los-mejores-metodos-y-herramientas/",
+    "destination": "/desbrozadoras-y-bordes/como-cortar-pasto-duro-y-alto/",
+    "reason": "Reubicado desde /curiosidades/como-cortar-pasto-duro-descubre-los-mejores-metodos-y-herramientas/ a Silo limpio desbrozadoras-y-bordes con 301 directo"
+  },
+  {
+    "source": "/curiosidades/como-hacer-para-que-no-salga-mas-pasto-soluciones-efectivas-y-permanentes/",
+    "destination": "/cuidado-del-cesped/como-quitar-el-pasto-de-un-terreno/",
+    "reason": "Solapamiento evitar que salga pasto -> fusionado en ID 56"
+  },
+  {
+    "source": "/curiosidades/como-puedo-cortar-el-pasto-sin-maquina-metodos-simples-y-efectivos/",
+    "destination": "/cuidado-del-cesped/como-cortar-el-cesped-sin-maquina/",
+    "reason": "Canibalización cortar pasto sin máquina -> fusionado en ID 36"
+  },
+  {
+    "source": "/curiosidades/como-quitar-el-pasto-de-un-terreno-soluciones-eficaces-y-faciles/",
+    "destination": "/cuidado-del-cesped/como-quitar-el-pasto-de-un-terreno/",
+    "reason": "Reubicado desde /curiosidades/como-quitar-el-pasto-de-un-terreno-soluciones-eficaces-y-faciles/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/curiosidades/como-saber-que-maquina-de-cortar-pasto-comprar-tu-guia-definitiva/",
+    "destination": "/cortacesped-bateria/precios-cortacesped-guia-compra/",
+    "reason": "Solapamiento qué máquina de cortar pasto comprar -> fusionado en ID 231"
+  },
+  {
+    "source": "/curiosidades/como-se-corta-el-cesped-por-primera-vez-guia-facil-para-principiantes/",
+    "destination": "/cuidado-del-cesped/como-cortar-el-cesped-por-primera-vez/",
+    "reason": "Reubicado desde /curiosidades/como-se-corta-el-cesped-por-primera-vez-guia-facil-para-principiantes/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/curiosidades/como-se-debe-cortar-el-pasto-consejos-practicos-para-un-cesped-perfecto/",
+    "destination": "/cuidado-del-cesped/como-cortar-el-cesped-correctamente/",
+    "reason": "Reubicado desde /curiosidades/como-se-debe-cortar-el-pasto-consejos-practicos-para-un-cesped-perfecto/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/curiosidades/como-se-poda-el-cesped-guia-practica-para-un-jardin-impecable/",
+    "destination": "/cuidado-del-cesped/como-cortar-el-cesped-correctamente/",
+    "reason": "Sinónimo regional cómo se poda el césped -> fusionado en ID 65"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-altura-ideal-del-cesped-descubre-el-secreto-para-un-jardin-perfecto/",
+    "destination": "/cuidado-del-cesped/altura-ideal-corte-cesped/",
+    "reason": "Reubicado desde /curiosidades/cual-es-la-altura-ideal-del-cesped-descubre-el-secreto-para-un-jardin-perfecto/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-cortadora-de-cesped-electrica-mas-potente-encuentra-la-mejor-opcion-para-tu-jardin/",
+    "destination": "/cortacesped-electrico/mejores-cortacespedes-electricos/",
+    "reason": "Solapamiento cortadora eléctrica más potente -> fusionado en ID 203"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-mejor-cortadora-de-cesped-encuentra-tu-companera-perfecta-para-el-jardin/",
+    "destination": "/cortacesped-bateria/precios-cortacesped-guia-compra/",
+    "reason": "Solapamiento cuál es la mejor cortadora -> fusionado en ID 231"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-mejor-hora-para-cortar-el-cesped-descubre-el-momento-perfecto/",
+    "destination": "/cuidado-del-cesped/mejor-hora-para-cortar-el-cesped/",
+    "reason": "Reubicado desde /curiosidades/cual-es-la-mejor-hora-para-cortar-el-cesped-descubre-el-momento-perfecto/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-mejor-manera-de-cortar-el-cesped-transforma-tu-jardin-con-estilo/",
+    "destination": "/cuidado-del-cesped/como-cortar-el-cesped-correctamente/",
+    "reason": "Duplicado mejor manera de cortar el césped -> fusionado en ID 65"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-mejor-marca-de-cortadora-de-cesped-descubre-tu-companera-perfecta/",
+    "destination": "/cortacesped-gasolina/mejores-marcas-cortacesped/",
+    "reason": "Reubicado desde /curiosidades/cual-es-la-mejor-marca-de-cortadora-de-cesped-descubre-tu-companera-perfecta/ a Silo limpio cortacesped-gasolina con 301 directo"
+  },
+  {
+    "source": "/curiosidades/cuando-cortar-el-pasto-para-que-no-crezca-tan-rapido-descubre-el-secreto-del-cesped-perfecto/",
+    "destination": "/cuidado-del-cesped/frecuencia-corte-cesped-crecimiento/",
+    "reason": "Reubicado desde /curiosidades/cuando-cortar-el-pasto-para-que-no-crezca-tan-rapido-descubre-el-secreto-del-cesped-perfecto/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/curiosidades/cuando-no-se-debe-cortar-el-pasto-evita-estos-momentos-y-salva-tu-cesped/",
+    "destination": "/cuidado-del-cesped/mejor-hora-para-cortar-el-cesped/",
+    "reason": "Intención complementaria cuándo no cortar el pasto -> fusionado en ID 86"
+  },
+  {
+    "source": "/curiosidades/cuando-se-corta-el-pasto-se-riega-descubre-el-secreto-para-un-cesped-de-revista/",
+    "destination": "/cuidado-del-cesped/regar-cesped-antes-o-despues-de-cortar/",
+    "reason": "Reubicado desde /curiosidades/cuando-se-corta-el-pasto-se-riega-descubre-el-secreto-para-un-cesped-de-revista/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/curiosidades/cuanto-consume-una-maquina-de-cortar-pasto-electrica-descubre-el-secreto-del-ahorro-energetico/",
+    "destination": "/cortacesped-electrico/consumo-electrico-cortacesped-watts/",
+    "reason": "Reubicado desde /curiosidades/cuanto-consume-una-maquina-de-cortar-pasto-electrica-descubre-el-secreto-del-ahorro-energetico/ a Silo limpio cortacesped-electrico con 301 directo"
+  },
+  {
+    "source": "/curiosidades/cuanto-se-tarda-en-cortar-el-pasto-descubre-el-tiempo-que-necesitas-para-un-jardin-perfecto/",
+    "destination": "/cuidado-del-cesped/cuanto-se-tarda-en-cortar-el-cesped/",
+    "reason": "Reubicado desde /curiosidades/cuanto-se-tarda-en-cortar-el-pasto-descubre-el-tiempo-que-necesitas-para-un-jardin-perfecto/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/curiosidades/cuanto-tiempo-dura-la-mezcla-de-gasolina-y-aceite-descubre-el-misterio-de-tu-cortadora-de-cesped/",
+    "destination": "/mantenimiento-y-motores/mezcla-gasolina-aceite-2-tiempos/",
+    "reason": "Reubicado desde /curiosidades/cuanto-tiempo-dura-la-mezcla-de-gasolina-y-aceite-descubre-el-misterio-de-tu-cortadora-de-cesped/ a Silo limpio mantenimiento-y-motores con 301 directo"
+  },
+  {
+    "source": "/curiosidades/cuantos-hp-tiene-que-tener-una-maquina-de-cortar-pasto-descubre-la-potencia-ideal-para-tu-jardin/",
+    "destination": "/mantenimiento-y-motores/potencia-hp-cc-cortacesped/",
+    "reason": "Duplicado cuántos HP tiene que tener una máquina de cortar pasto -> fusionado en ID 131"
+  },
+  {
+    "source": "/curiosidades/cuantos-hp-tiene-una-cortadora-de-cesped-descubre-la-potencia-ideal-para-tu-jardin/",
+    "destination": "/mantenimiento-y-motores/potencia-hp-cc-cortacesped/",
+    "reason": "Reubicado desde /curiosidades/cuantos-hp-tiene-una-cortadora-de-cesped-descubre-la-potencia-ideal-para-tu-jardin/ a Silo limpio mantenimiento-y-motores con 301 directo"
+  },
+  {
+    "source": "/curiosidades/cuantos-litros-de-aceite-lleva-una-cortadora-de-cesped-despejemos-el-misterio/",
+    "destination": "/curiosidades/que-aceite-lleva-un-corta-cesped-descubre-el-lubricante-ideal-para-tu-maquina/",
+    "reason": "Duplicado sobre litros de aceite -> fusionado en ID 146"
+  },
+  {
+    "source": "/curiosidades/donde-guardar-la-cortadora-de-pasto-encuentra-el-escondite-perfecto-para-tu-aliada-verde/",
+    "destination": "/mantenimiento-y-motores/como-guardar-cortacesped-invierno/",
+    "reason": "Reubicado desde /curiosidades/donde-guardar-la-cortadora-de-pasto-encuentra-el-escondite-perfecto-para-tu-aliada-verde/ a Silo limpio mantenimiento-y-motores con 301 directo"
+  },
+  {
+    "source": "/curiosidades/donde-se-tira-el-cesped-cortado-dale-un-buen-destino-a-tus-recortes/",
+    "destination": "/cuidado-del-cesped/que-hacer-con-el-cesped-cortado-mulching-compost/",
+    "reason": "Solapamiento dónde tirar el césped cortado -> fusionado en ID 173"
+  },
+  {
+    "source": "/curiosidades/que-cantidad-de-aceite-lleva-una-podadora-de-pasto-descubre-el-secreto-para-mantener-tu-jardin-impecable/",
+    "destination": "/curiosidades/que-aceite-lleva-un-corta-cesped-descubre-el-lubricante-ideal-para-tu-maquina/",
+    "reason": "Canibalización confirmada en GSC (63 imp) sobre aceite para podadora -> fusionado en ID 146"
+  },
+  {
+    "source": "/curiosidades/que-debo-tener-en-cuenta-a-la-hora-de-comprar-una-maquina-de-cortar-cesped-aventurate-en-el-mundo-del-cesped-perfecto/",
+    "destination": "/cortacesped-bateria/precios-cortacesped-guia-compra/",
+    "reason": "Solapamiento qué tener en cuenta al comprar cortacésped -> fusionado en ID 231"
+  },
+  {
+    "source": "/curiosidades/que-es-lo-mejor-para-cortar-el-cesped-descubre-la-herramienta-perfecta-para-tu-jardin/",
+    "destination": "/cortacesped-bateria/precios-cortacesped-guia-compra/",
+    "reason": "Solapamiento qué es lo mejor para cortar el césped -> fusionado en ID 231"
+  },
+  {
+    "source": "/curiosidades/que-es-mejor-podadora-manual-o-electrica-descubre-la-herramienta-ideal-para-tu-jardin/",
+    "destination": "/tractores-y-manuales/cortacesped-manual-vs-electrico/",
+    "reason": "Reubicado desde /curiosidades/que-es-mejor-podadora-manual-o-electrica-descubre-la-herramienta-ideal-para-tu-jardin/ a Silo limpio tractores-y-manuales con 301 directo"
+  },
+  {
+    "source": "/curiosidades/que-es-una-podadora-de-pasto-electrica-descubre-la-herramienta-perfecta-para-tu-jardin/",
+    "destination": "/cortacesped-electrico/mejores-cortacespedes-electricos/",
+    "reason": "Solapamiento podadora de pasto eléctrica -> fusionado en ID 203"
+  },
+  {
+    "source": "/curiosidades/que-hacer-con-el-cesped-recien-cortado-transforma-tu-jardin-y-diviertete-en-el-proceso/",
+    "destination": "/cuidado-del-cesped/que-hacer-con-el-cesped-cortado-mulching-compost/",
+    "reason": "Reubicado desde /curiosidades/que-hacer-con-el-cesped-recien-cortado-transforma-tu-jardin-y-diviertete-en-el-proceso/ a Silo limpio cuidado-del-cesped con 301 directo"
+  },
+  {
+    "source": "/resenas/descubre-la-mejor-desbrozadora-electrica-para-tu-jardin-la-herramienta-perfecta-para-un-cesped-impecable/",
+    "destination": "/desbrozadoras-y-bordes/mejores-desbrozadoras-electricas/",
+    "reason": "Reubicado desde /resenas/descubre-la-mejor-desbrozadora-electrica-para-tu-jardin-la-herramienta-perfecta-para-un-cesped-impecable/ a Silo limpio desbrozadoras-y-bordes con 301 directo"
+  },
+  {
+    "source": "/resenas/descubre-la-mejor-cortadora-de-cesped-electrica-para-un-jardin-perfecto/",
+    "destination": "/cortacesped-electrico/mejores-cortacespedes-electricos/",
+    "reason": "Reubicado desde /resenas/descubre-la-mejor-cortadora-de-cesped-electrica-para-un-jardin-perfecto/ a Silo limpio cortacesped-electrico con 301 directo"
+  },
+  {
+    "source": "/resenas/la-mejor-bordeadora-de-cesped-manten-tu-jardin-impecable-con-la-herramienta-perfecta/",
+    "destination": "/desbrozadoras-y-bordes/mejores-bordeadoras-orilladoras-cesped/",
+    "reason": "Reubicado desde /resenas/la-mejor-bordeadora-de-cesped-manten-tu-jardin-impecable-con-la-herramienta-perfecta/ a Silo limpio desbrozadoras-y-bordes con 301 directo"
+  },
+  {
+    "source": "/resenas/la-mejor-cortadora-de-cesped-manual-manten-tu-jardin-impecable-de-manera-ecologica-y-eficiente/",
+    "destination": "/tractores-y-manuales/mejores-cortacespedes-manuales-helicoidales/",
+    "reason": "Reubicado desde /resenas/la-mejor-cortadora-de-cesped-manual-manten-tu-jardin-impecable-de-manera-ecologica-y-eficiente/ a Silo limpio tractores-y-manuales con 301 directo"
+  },
+  {
+    "source": "/resenas/la-mejor-cortadora-de-cesped-a-explosion-potencia-y-eficiencia-para-tu-jardin/",
+    "destination": "/cortacesped-gasolina/mejores-cortacespedes-gasolina-nafteros/",
+    "reason": "Reubicado desde /resenas/la-mejor-cortadora-de-cesped-a-explosion-potencia-y-eficiencia-para-tu-jardin/ a Silo limpio cortacesped-gasolina con 301 directo"
+  },
+  {
+    "source": "/resenas/la-mejor-cortadora-de-pasto-naftera-potencia-y-eficiencia-para-tu-jardin/",
+    "destination": "/cortacesped-gasolina/mejores-cortacespedes-gasolina-nafteros/",
+    "reason": "Canibalización regional cortadora de pasto naftera -> fusionado en ID 212"
+  },
+  {
+    "source": "/resenas/descubre-la-mejor-petri-cortadora-de-cesped-para-tu-jardin-eficiencia-y-calidad-garantizada/",
+    "destination": "/cortacesped-electrico/cortadora-de-cesped-petri-opiniones/",
+    "reason": "Reubicado desde /resenas/descubre-la-mejor-petri-cortadora-de-cesped-para-tu-jardin-eficiencia-y-calidad-garantizada/ a Silo limpio cortacesped-electrico con 301 directo"
+  },
+  {
+    "source": "/resenas/descubre-la-mejor-cortadora-de-cesped-dibra-eficiencia-y-calidad-para-tu-jardin/",
+    "destination": "/cortacesped-electrico/cortadora-de-cesped-dibra-opiniones/",
+    "reason": "Reubicado desde /resenas/descubre-la-mejor-cortadora-de-cesped-dibra-eficiencia-y-calidad-para-tu-jardin/ a Silo limpio cortacesped-electrico con 301 directo"
+  },
+  {
+    "source": "/resenas/descubre-la-mejor-cortadora-de-cesped-naftera-potencia-y-eficiencia-para-tu-jardin/",
+    "destination": "/cortacesped-gasolina/mejores-cortacespedes-gasolina-nafteros/",
+    "reason": "Canibalización regional cortadora de césped naftera -> fusionado en ID 212"
+  },
+  {
+    "source": "/resenas/descubre-la-mejor-cortadora-de-cesped-tractor-eficiencia-y-comodidad-para-grandes-jardines/",
+    "destination": "/tractores-y-manuales/mejores-tractores-cortacesped/",
+    "reason": "Reubicado desde /resenas/descubre-la-mejor-cortadora-de-cesped-tractor-eficiencia-y-comodidad-para-grandes-jardines/ a Silo limpio tractores-y-manuales con 301 directo"
+  },
+  {
+    "source": "/resenas/descubre-el-precio-de-las-cortadoras-de-cesped-encuentra-la-mejor-opcion-para-tu-jardin/",
+    "destination": "/cortacesped-bateria/precios-cortacesped-guia-compra/",
+    "reason": "Reubicado desde /resenas/descubre-el-precio-de-las-cortadoras-de-cesped-encuentra-la-mejor-opcion-para-tu-jardin/ a Silo limpio cortacesped-bateria con 301 directo"
+  },
+  {
+    "source": "/resenas/revoluciona-tu-jardin-con-una-cortadora-de-cesped-robot-tecnologia-y-comodidad-al-alcance-de-tu-mano/",
+    "destination": "/robots-cortacesped/mejores-robots-cortacesped/",
+    "reason": "Reubicado desde /resenas/revoluciona-tu-jardin-con-una-cortadora-de-cesped-robot-tecnologia-y-comodidad-al-alcance-de-tu-mano/ a Silo limpio robots-cortacesped con 301 directo"
+  }
+]
