@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getCategories } from "@/lib/articles-server";
-import { OWNER_LOCATION, OWNER_NAME, SITE_EMAIL, SITE_NAME } from "@/lib/site";
+import { OWNER_LOCATION, SITE_EMAIL, SITE_NAME } from "@/lib/site";
 
 export default function Footer() {
   const categories = getCategories();
@@ -23,9 +23,9 @@ export default function Footer() {
               Laboratorio editorial independiente especializado en cortacéspedes a batería, gasolina 4T, robots sin cable RTK, tractores, desbrozadoras y mantenimiento mecánico del jardín para España, EE. UU. y Latinoamérica.
             </p>
             <p className="mt-3 text-xs text-emerald-200/75">
-              Titular: <strong className="text-white">{OWNER_NAME}</strong> · {OWNER_LOCATION}
+              Ubicación: {OWNER_LOCATION}
               <br />
-              Contacto:{" "}
+              Contacto oficial:{" "}
               <a href={`mailto:${SITE_EMAIL}`} className="underline hover:text-[#a3e635]">
                 {SITE_EMAIL}
               </a>
@@ -83,9 +83,19 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-white/10 pt-6 text-[11px] leading-relaxed text-emerald-100/70">
+        <div className="mt-10 border-t border-white/10 pt-6 text-xs leading-relaxed text-emerald-100/80 space-y-2">
           <p>
-            © {new Date().getFullYear()} {SITE_NAME}.com — Propiedad de {OWNER_NAME} ({OWNER_LOCATION}). En calidad de Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables en Amazon.com y Amazon.es. Desconecta siempre la bujía o retira la batería antes de limpiar o afilar cuchillas.
+            © {new Date().getFullYear()} {SITE_NAME}.com. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline underline-offset-4 hover:text-[#a3e635] transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
+          </p>
+          <p className="text-[11px] text-emerald-100/65">
+            En calidad de Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables en Amazon.com y Amazon.es. Desconecta siempre la bujía o retira la batería antes de limpiar o afilar cuchillas.
           </p>
         </div>
       </div>

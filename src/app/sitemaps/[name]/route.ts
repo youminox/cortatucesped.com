@@ -26,6 +26,7 @@ export async function GET(
       { path: "/", priority: "1.0", freq: "daily" },
       { path: "/calculadora-cortacesped/", priority: "0.9", freq: "weekly" },
       { path: "/sobre-nosotros/", priority: "0.5", freq: "monthly" },
+      { path: "/carlos-eden-lingan-borja/", priority: "0.6", freq: "monthly" },
       { path: "/contacto/", priority: "0.4", freq: "monthly" },
       { path: "/aviso-afiliados-amazon/", priority: "0.3", freq: "yearly" },
       { path: "/aviso-legal/", priority: "0.3", freq: "yearly" },
