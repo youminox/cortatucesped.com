@@ -4,6 +4,7 @@ import "./globals.css";
 import { ADSENSE_CLIENT, OWNER_NAME, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
 import ClientEffects from "@/components/ClientEffects";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -90,6 +91,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <ClientEffects />
         <ChatWidgetLoader />
+              <AmazonClickTracker />
       </body>
     </html>
   );
