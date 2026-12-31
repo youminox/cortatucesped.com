@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
 import ArticleCard from "@/components/ArticleCard";
 import { JsonLd } from "@/components/Breadcrumbs";
 import Footer from "@/components/Footer";
@@ -8,6 +9,7 @@ import HeroSearch from "@/components/HeroSearch";
 import MowerCalculatorClient from "@/components/MowerCalculatorClient";
 import ReadingProgress from "@/components/ReadingProgress";
 import TechOrbitClient from "@/components/TechOrbitClient";
+import { FEATURED_HOME_MOWERS } from "@/lib/amazon";
 import {
   getCategories,
   getFeaturedVisualGallery,
@@ -222,6 +224,16 @@ export default function HomePage() {
             </div>
           </section>
         )}
+
+        {/* 3B. Escaparate Top 3 Cortacéspedes Estrella en Amazon (ES Live + US) */}
+        <section id="top-cortacespedes-amazon" className="wrap pb-8" data-reveal>
+          <AmazonAffiliateBox
+            variant="showcase"
+            products={FEATURED_HOME_MOWERS}
+            title="Top 3 cortacéspedes estrella en Amazon"
+            subtitle="Batería Li-Ion 36V, robot sin cable GPS/RTK y eléctrico urbano: los 3 modelos más equilibrados según nuestras pruebas técnicas."
+          />
+        </section>
 
         {/* 4. Calculadora y Selector Interactivo del Cortacésped Ideal */}
         <section id="calculadora" className="bg-[#f7faf6] py-14 border-y border-[#dbe7dd]" data-reveal>
