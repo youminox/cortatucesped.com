@@ -365,23 +365,5 @@ export function buildAmazonUrl(
  * concentran ~87% de las impresiones de GSC y ~85% de los ingresos de AdSense del dominio.
  */
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") {
-    return "US";
-  }
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      tz.startsWith("Europe/") ||
-      lang === "es-es"
-    ) {
-      return "ES";
-    }
-    return "US";
-  } catch {
-    return "US";
-  }
+  return "ES";
 }

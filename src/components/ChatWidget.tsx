@@ -54,7 +54,7 @@ export default function ChatWidget() {
   const [enabled, setEnabled] = useState(true);
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [visitorId, setVisitorId] = useState("anon");
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [brokenImages, setBrokenImages] = useState<Record<string, boolean>>({});
