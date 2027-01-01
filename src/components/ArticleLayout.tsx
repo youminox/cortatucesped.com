@@ -91,7 +91,7 @@ export default function ArticleLayout({
         />
 
         <div className="grid gap-10 lg:grid-cols-12">
-          <article className="lg:col-span-8">
+          <article className="min-w-0 lg:col-span-8">
             {/* Cabecera adaptativa: con fotografía real .webp < 100 KB o cabecera editorial tipográfica potente */}
             {hasImg && article.image ? (
               <header className="mb-7">
@@ -319,7 +319,7 @@ export default function ArticleLayout({
           </article>
 
           {/* Barra lateral escritorio: TOC sticky + Calculadora CTA */}
-          <aside className="hidden lg:col-span-4 lg:block">
+          <aside className="min-w-0 hidden lg:col-span-4 lg:block">
             <div className="sticky top-24 space-y-5">
               {article.toc && article.toc.length > 0 && (
                 <div className="rounded-2xl border border-[#dbe7dd] bg-[#f7faf6] p-5">
